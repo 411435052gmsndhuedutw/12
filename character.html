@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>角色設計（三視圖與全套服裝）｜設計作品集</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;800&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo">設計作品集 Portfolio</a>
+      <nav class="nav-links">
+        <a href="index.html">精選成果</a>
+        <a href="character.html" class="active">角色設計（三視圖＆服裝）</a>
+        <a href="more.html">更多設計</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h1>角色設計完整設定集</h1>
+    <p>完整收錄角色三視圖（正面、側面、背面）以及所有服裝造型設定，無刪減一次完整呈現。</p>
+  </section>
+
+  <main class="container">
+    <section class="character-showcase">
+      <span class="tag tag-character">角色三視圖（全放）</span>
+      <h3>角色三視圖設定（正面／側面／背面）</h3>
+      <p>完整呈現角色頭身比例、髮型輪廓、五官特徵與背面配件結構，作為動畫、貼圖與周邊製作的標準基準圖。</p>
+      <img class="turnaround-img" src="assets/char_turnaround.svg" alt="角色三視圖" />
+    </section>
+
+    <div class="section-header">
+      <div>
+        <h2>全套服裝設定（完整收錄）</h2>
+        <p>所有角色服裝設計皆完整展示於此區，點擊可放大檢視細節。</p>
+      </div>
+    </div>
+
+    <div class="grid">
+      <article class="card">
+        <div class="card-thumb">
+          <img src="assets/costume_1.svg" alt="服裝設定 01" />
+        </div>
+        <div class="card-body">
+          <span class="tag tag-character">服裝 01｜日常便服</span>
+          <h3 class="card-title">日常便服造型</h3>
+          <p class="card-desc">符合角色性格的日常穿搭，著重舒適剪裁、主色調平衡與隨身小物設計。</p>
+          <button class="btn" onclick="openModal('服裝 01｜日常便服造型', '角色服裝設定', '完整展示日常服裝的正面細節、配色色票與配件拆解。', 'assets/costume_1.svg')">檢視服裝細節</button>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-thumb">
+          <img src="assets/costume_2.svg" alt="服裝設定 02" />
+        </div>
+        <div class="card-body">
+          <span class="tag tag-character">服裝 02｜主題舞台裝</span>
+          <h3 class="card-title">主題活動／舞台服裝</h3>
+          <p class="card-desc">強化視覺辨識度與動態層次感，加入裝飾細節與多層次布料設計。</p>
+          <button class="btn" onclick="openModal('服裝 02｜主題活動／舞台服裝', '角色服裝設定', '完整展示主題服裝的層次剪裁、飾品結構與背面設計。', 'assets/costume_2.svg')">檢視服裝細節</button>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-thumb">
+          <img src="assets/costume_3.svg" alt="服裝設定 03" />
+        </div>
+        <div class="card-body">
+          <span class="tag tag-character">服裝 03｜特別限定裝</span>
+          <h3 class="card-title">季節限定／特別服裝</h3>
+          <p class="card-desc">延伸世界觀與節慶主題的特別造型，完整保留角色核心特徵並展現不同風格。</p>
+          <button class="btn" onclick="openModal('服裝 03｜季節限定／特別服裝', '角色服裝設定', '完整收錄特別版服裝造型與配件設定，可依需求繼續新增更多套服裝卡片。', 'assets/costume_3.svg')">檢視服裝細節</button>
+        </div>
+      </article>
+    </div>
+
+    <div class="cta-box">
+      <div>
+        <h3>返回首頁或查看更多延伸作品</h3>
+        <p>所有導覽連結皆已正確對應，點擊即可切換頁面。</p>
+      </div>
+      <div style="display:flex; gap:12px; flex-wrap:wrap;">
+        <a href="index.html" class="btn">回到精選成果</a>
+        <a href="more.html" class="btn btn-outline">前往更多設計</a>
+      </div>
+    </div>
+  </main>
+
+  <div id="detailModal" class="modal">
+    <div class="modal-content">
+      <img id="modalImg" src="" alt="服裝預覽" />
+      <div class="modal-body">
+        <span id="modalTag" class="tag tag-character">角色服裝設定</span>
+        <h3 id="modalTitle">服裝標題</h3>
+        <p id="modalDesc">服裝說明</p>
+        <button class="btn" onclick="closeModal()">關閉視窗</button>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2026 設計作品集 Portfolio｜角色三視圖與全套服裝完整收錄</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
