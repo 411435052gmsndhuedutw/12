@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>設計作品集｜精選成果展示</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;800&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo">設計作品集 Portfolio</a>
+      <nav class="nav-links">
+        <a href="index.html" class="active">精選成果</a>
+        <a href="character.html">角色設計（三視圖＆服裝）</a>
+        <a href="more.html">更多設計</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h1>精選設計成果展示</h1>
+    <p>聚焦六大核心設計成果：互動式簡報、動畫、四格漫畫、海報、教學圖表與 LINE 貼圖，清楚呈現每項作品的定位與細節。</p>
+  </section>
+
+  <main class="container">
+    <div class="section-header">
+      <div>
+        <h2>六大精選成果</h2>
+        <p>已將「海報（宣傳主視覺）」與「教學圖表（知識步驟圖解）」明確區隔，所有按鈕皆可正常檢視詳情。</p>
+      </div>
+    </div>
+
+    <div class="filter-bar">
+      <button class="filter-btn active" onclick="filterWorks('all', this)">全部成果 (6)</button>
+      <button class="filter-btn" onclick="filterWorks('slides', this)">互動式簡報</button>
+      <button class="filter-btn" onclick="filterWorks('animation', this)">動畫</button>
+      <button class="filter-btn" onclick="filterWorks('comic', this)">四格漫畫</button>
+      <button class="filter-btn" onclick="filterWorks('poster', this)">海報</button>
+      <button class="filter-btn" onclick="filterWorks('infographic', this)">教學圖表</button>
+      <button class="filter-btn" onclick="filterWorks('sticker', this)">LINE 貼圖</button>
+    </div>
+
+    <div class="grid">
+      <!-- 1. 互動式簡報 -->
+      <article class="card work-card" data-category="slides">
+        <img src="assets/slides.svg" alt="互動式簡報" />
+        <div class="card-body">
+          <span class="tag tag-slides">互動式簡報</span>
+          <h3 class="card-title">互動式簡報設計</h3>
+          <p class="card-desc">結合點擊觸發、頁面轉場與資訊分層設計，讓簡報具備可操作性與沉浸式閱讀體驗。</p>
+          <button class="btn" onclick="openModal('互動式簡報設計', '互動式簡報', '整合動態轉場、互動選單與視覺引導，讓觀眾可依需求探索簡報內容。在此替換為你的實際簡報連結或嵌入畫面。', 'assets/slides.svg')">查看作品詳情</button>
+        </div>
+      </article>
+
+      <!-- 2. 動畫 -->
+      <article class="card work-card" data-category="animation">
+        <img src="assets/animation.svg" alt="動畫" />
+        <div class="card-body">
+          <span class="tag tag-animation">動畫</span>
+          <h3 class="card-title">原創動畫短片</h3>
+          <p class="card-desc">從腳本分鏡、動態關鍵影格到音效節奏搭配，完整呈現角色情緒與畫面張力。</p>
+          <button class="btn" onclick="openModal('原創動畫短片', '動畫', '包含分鏡腳本發想、角色動態設計與剪輯合成。在此可嵌入影片播放器或放上動畫展示連結。', 'assets/animation.svg')">查看作品詳情</button>
+        </div>
+      </article>
+
+      <!-- 3. 四格漫畫 -->
+      <article class="card work-card" data-category="comic">
+        <img src="assets/comic.svg" alt="四格漫畫" />
+        <div class="card-body">
+          <span class="tag tag-comic">四格漫畫</span>
+          <h3 class="card-title">日常主題四格漫畫</h3>
+          <p class="card-desc">透過精準的「起、承、轉、合」分鏡節奏與角色表情張力，在四格篇幅內傳遞趣味故事。</p>
+          <button class="btn" onclick="openModal('日常主題四格漫畫', '四格漫畫', '以角色日常互動為核心，運用簡潔分鏡與反轉笑點設計，適合社群連載與品牌故事推廣。', 'assets/comic.svg')">查看作品詳情</button>
+        </div>
+      </article>
+
+      <!-- 4. 海報（明確區隔：宣傳主視覺） -->
+      <article class="card work-card" data-category="poster">
+        <img src="assets/poster.svg" alt="海報" />
+        <div class="card-body">
+          <span class="tag tag-poster">海報｜宣傳主視覺</span>
+          <h3 class="card-title">活動主題宣傳海報</h3>
+          <p class="card-desc">以強烈主視覺構圖、字體層次與色彩對比吸引目光，專注於活動宣傳與品牌印象建立。</p>
+          <button class="btn" onclick="openModal('活動主題宣傳海報', '海報｜宣傳主視覺', '【與教學圖表的差異】海報強調第一眼視覺張力、主標語編排與活動資訊傳達，適合張貼宣傳與主視覺曝光。', 'assets/poster.svg')">查看作品詳情</button>
+        </div>
+      </article>
+
+      <!-- 5. 教學圖表（明確區隔：知識步驟拆解） -->
+      <article class="card work-card" data-category="infographic">
+        <img src="assets/infographic.svg" alt="教學圖表" />
+        <div class="card-body">
+          <span class="tag tag-infographic">教學圖表｜步驟與知識圖解</span>
+          <h3 class="card-title">流程拆解與概念教學圖表</h3>
+          <p class="card-desc">將複雜概念轉化為「步驟 1 → 2 → 3」視覺化圖解與重點比較，幫助學習者快速理解與記憶。</p>
+          <button class="btn" onclick="openModal('流程拆解與概念教學圖表', '教學圖表｜步驟與知識圖解', '【與海報的差異】教學圖表著重資訊結構化、邏輯流程引導與圖文對照說明，降低學習門檻。', 'assets/infographic.svg')">查看作品詳情</button>
+        </div>
+      </article>
+
+      <!-- 6. LINE 貼圖 -->
+      <article class="card work-card" data-category="sticker">
+        <img src="assets/line_sticker.svg" alt="LINE 貼圖" />
+        <div class="card-body">
+          <span class="tag tag-sticker">LINE 貼圖</span>
+          <h3 class="card-title">原創角色 LINE 貼圖組</h3>
+          <p class="card-desc">針對日常聊天高頻情境設計，兼具清晰輪廓、生動表情與高辨識度文字排版。</p>
+          <button class="btn" onclick="openModal('原創角色 LINE 貼圖組', 'LINE 貼圖', '完整規劃貼圖尺寸規格、去背邊緣處理與日常實用台詞，可連結至 LINE STORE 貼圖頁面。', 'assets/line_sticker.svg')">查看作品詳情</button>
+        </div>
+      </article>
+    </div>
+
+    <div class="cta-box">
+      <div>
+        <h3>想看角色完整三視圖、全套服裝設計與其他創作嗎？</h3>
+        <p>角色設定（含正面／側面／背面三視圖與全部服裝）及其他延伸設計已完整收錄於專屬分頁。</p>
+      </div>
+      <div style="display:flex; gap:12px; flex-wrap:wrap;">
+        <a href="character.html" class="btn">前往角色設計專區</a>
+        <a href="more.html" class="btn btn-outline">瀏覽更多設計</a>
+      </div>
+    </div>
+  </main>
+
+  <div id="detailModal" class="modal">
+    <div class="modal-content">
+      <img id="modalImg" src="" alt="作品預覽" />
+      <div class="modal-body">
+        <span id="modalTag" class="tag tag-slides">分類</span>
+        <h3 id="modalTitle">作品標題</h3>
+        <p id="modalDesc">作品說明</p>
+        <button class="btn" onclick="closeModal()">關閉視窗</button>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2026 設計作品集 Portfolio｜所有頁面與按鈕路徑皆已修正完成</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
